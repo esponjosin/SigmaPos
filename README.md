@@ -393,23 +393,6 @@ The generated PDFs feature:
 
 This project is licensed under **GNU AGPL v3**. See the [LICENSE](./LICENSE) file for full details.
 
-### Resumen de Permisos
-
-| ✅ Puedes | ❌ No puedes |
-|-----------|--------------|
-| Usar y modificar el código | Eliminar el aviso de copyright |
-| Distribuir con atribución | Usar sin licencia válida |
-| Crear derivados | Usar comercialmente sin acuerdo |
-
-### Atribución Requerida
-
-Cuando uses este software, debes mantener visible:
-- "SigmaPos" como nombre del producto
-- "Esponjosin" como desarrollador original
-- Referencia a la licencia GNU AGPL
-
----
-
 <div align="center">
 
 **© 2026 Esponjosin. Todos los derechos reservados.**
